@@ -10,14 +10,10 @@
 
 DevOps Engineer building cloud-native infrastructure and automation on AWS. Focused on building and shipping real-world DevOps projects not just learning tools.
 
-→ Alert Intelligence – Intelligent alert correlation & Kubernetes auto-remediation (FastAPI · Prometheus · Alertmanager · Slack · Kubernetes)
-
 Featured Projects:
-
+→ Alert Intelligence – Intelligent alert correlation & Kubernetes auto-remediation (FastAPI · Prometheus · Alertmanager · Slack · Kubernetes)<br>
 → VibeScan – Open-source AI Code Security Scanner<br>
 → DORA Metrics Dashboard (React · AWS Lambda · DynamoDB)<br>
-→ Hospital Reliability Platform (Kubernetes · Jenkins · Prometheus)<br>
-→ AI-Powered Pipeline Optimizer (ML · FastAPI · Docker)<br>
 
 Tech Stack<br>
 AWS · Docker · Kubernetes · Linux · Terraform · Jenkins · GitHub Actions · Ansible · Prometheus · Grafana · Python<br>
