@@ -10,8 +10,6 @@
 
 DevOps Engineer building cloud-native infrastructure and automation on AWS. Focused on building and shipping real-world DevOps projects not just learning tools.
 
-Currently building:
-
 → Alert Intelligence – Intelligent alert correlation & Kubernetes auto-remediation (FastAPI · Prometheus · Alertmanager · Slack · Kubernetes)
 
 Featured Projects:
