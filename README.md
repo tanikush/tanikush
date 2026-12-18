@@ -10,7 +10,7 @@
 
 DevOps Engineer building cloud-native infrastructure and automation on AWS. Focused on building and shipping real-world DevOps projects not just learning tools.
 
-Featured Projects:
+Featured Projects:<br>
 → Alert Intelligence – Intelligent alert correlation & Kubernetes auto-remediation (FastAPI · Prometheus · Alertmanager · Slack · Kubernetes)<br>
 → VibeScan – Open-source AI Code Security Scanner<br>
 → DORA Metrics Dashboard (React · AWS Lambda · DynamoDB)<br>
