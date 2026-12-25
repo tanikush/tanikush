@@ -43,7 +43,7 @@ DevOps Internships · Cloud Engineering · Site Reliability Engineering (SRE)
     <img src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white" />
   </a>
   &nbsp;&nbsp;
-  <a href="https://tanikush.github.io/DevOps-portfolio/">
+  <a href="https://tanisha-portfolio-ecru-two.vercel.app">
     <img src="https://img.shields.io/badge/Portfolio-%2300BFFF.svg?logo=github&logoColor=white" />
   </a>
 </p>
